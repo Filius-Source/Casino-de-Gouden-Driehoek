@@ -5,13 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="2820a29b-b253-4cb1-b557-44201f378655" name="Changes" comment="Toevoeging van roulette.py inclusief spelregels">
-      <change afterPath="$PROJECT_DIR$/.idea/.name" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.run/Horlings - Week 1 - Casino de Gouden Driehoek.run.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.run/Les 2.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -42,65 +36,65 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0000000000000147" />
-      <entry key="S10" value="1.0000005482570655" />
-      <entry key="S30" value="1.0821842000991508" />
-      <entry key="S60" value="2.701495486627757" />
-      <entry key="M2" value="8.812354499870715" />
-      <entry key="M5" value="22.44517621630125" />
-      <entry key="M10" value="44.275736572425586" />
-      <entry key="M15" value="69.14929185386029" />
-      <entry key="M30" value="146.87786147397492" />
-      <entry key="H1" value="283.75918240137787" />
-      <entry key="H2" value="469.51431405917737" />
-      <entry key="H4" value="712.9516039741437" />
-      <entry key="D1" value="1305.9681288400413" />
-      <entry key="W1" value="1501.8489428760474" />
+      <entry key="MS100" value="1.006772303274487" />
+      <entry key="MS500" value="1.5742195682452849" />
+      <entry key="S2" value="4.010012393042185" />
+      <entry key="S5" value="8.51293178340902" />
+      <entry key="S10" value="15.249000401870555" />
+      <entry key="S30" value="29.828902635373225" />
+      <entry key="S60" value="37.33074451237866" />
+      <entry key="M2" value="42.18400402563687" />
+      <entry key="M5" value="45.85699421090471" />
+      <entry key="M10" value="51.972735771910145" />
+      <entry key="M15" value="63.794017167170345" />
+      <entry key="M30" value="119.61319463151352" />
+      <entry key="H1" value="246.50947575720363" />
+      <entry key="H2" value="440.8065474361161" />
+      <entry key="H4" value="700.1511370570187" />
+      <entry key="D1" value="1334.7184056343478" />
+      <entry key="W1" value="1546.666565201113" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
       <entry key="S2" value="0.0" />
-      <entry key="S5" value="5.516767868650604E-161" />
-      <entry key="S10" value="7.427494779446678E-81" />
-      <entry key="S30" value="1.9520421597116124E-27" />
-      <entry key="S60" value="4.513905928257075E-14" />
-      <entry key="M2" value="2.412782459557418E-7" />
-      <entry key="M5" value="0.003131390073782244" />
-      <entry key="M10" value="0.08078523977713807" />
-      <entry key="M15" value="0.25517785894717987" />
-      <entry key="M30" value="0.9056123677858261" />
-      <entry key="H1" value="1.8452638298844453" />
-      <entry key="H2" value="2.8321813087150915" />
-      <entry key="H4" value="4.101246081777891" />
-      <entry key="D1" value="7.56233055554353" />
-      <entry key="W1" value="8.768962317233848" />
+      <entry key="S5" value="2.2564296653915568E-272" />
+      <entry key="S10" value="1.5021416930138829E-136" />
+      <entry key="S30" value="5.318371962917463E-46" />
+      <entry key="S60" value="2.3561192170071578E-23" />
+      <entry key="M2" value="5.5123977367420914E-12" />
+      <entry key="M5" value="4.357788235210764E-5" />
+      <entry key="M10" value="0.009530078853745882" />
+      <entry key="M15" value="0.061378929028125355" />
+      <entry key="M30" value="0.4441508561035776" />
+      <entry key="H1" value="1.292267875279194" />
+      <entry key="H2" value="2.3701077584441186" />
+      <entry key="H4" value="3.751797142615209" />
+      <entry key="D1" value="7.450914447152934" />
+      <entry key="W1" value="8.750388498937756" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.8001333481407594E-82" />
-      <entry key="MS500" value="4.477761268562725E-17" />
-      <entry key="S2" value="8.180224710164257E-5" />
-      <entry key="S5" value="0.023179608341282187" />
-      <entry key="S10" value="0.15224905650139117" />
-      <entry key="S30" value="0.61614199753027" />
-      <entry key="S60" value="2.4320911759069923" />
-      <entry key="M2" value="8.666867545905115" />
-      <entry key="M5" value="22.387091735763097" />
-      <entry key="M10" value="44.32460043167052" />
-      <entry key="M15" value="69.38186775871357" />
-      <entry key="M30" value="147.76966231587463" />
-      <entry key="H1" value="285.59551869219894" />
-      <entry key="H2" value="472.3407957095217" />
-      <entry key="H4" value="717.0491528869663" />
-      <entry key="D1" value="1313.5294744327607" />
-      <entry key="W1" value="1510.6177466584447" />
+      <entry key="MS100" value="0.9658056224047108" />
+      <entry key="MS500" value="1.5617887834887825" />
+      <entry key="S2" value="4.002297131136916" />
+      <entry key="S5" value="8.506061784193452" />
+      <entry key="S10" value="15.242478501518276" />
+      <entry key="S30" value="29.8243796270507" />
+      <entry key="S60" value="37.327865115787276" />
+      <entry key="M2" value="42.182359807255395" />
+      <entry key="M5" value="45.85547360011584" />
+      <entry key="M10" value="51.97813396554365" />
+      <entry key="M15" value="63.84971315047528" />
+      <entry key="M30" value="120.05044736411064" />
+      <entry key="H1" value="247.7954290595424" />
+      <entry key="H2" value="443.1718541313529" />
+      <entry key="H4" value="703.8995363763571" />
+      <entry key="D1" value="1342.1683470153378" />
+      <entry key="W1" value="1555.416795127402" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
-    <option name="selectedTabId" value="ProjectErrors" />
+    <option name="selectedTabId" value="CurrentFile" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 6,
@@ -118,11 +112,12 @@
     &quot;Python.Horlings - Week 1 - Casino de Gouden Driehoek (2).executor&quot;: &quot;Run&quot;,
     &quot;Python.Horlings - Week 1 - Casino de Gouden Driehoek.executor&quot;: &quot;Run&quot;,
     &quot;Python.Test.executor&quot;: &quot;Run&quot;,
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
     &quot;Python.roulette.executor&quot;: &quot;Run&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
     &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
     &quot;last_opened_file_path&quot;: &quot;C:/Users/rlhor/PycharmProjects/PythonProject1&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
@@ -149,7 +144,7 @@
       <recent name="C:\Users\rlhor\PycharmProjects\PythonProject1" />
     </key>
   </component>
-  <component name="RunManager" selected="Python.Horlings - Week 1 - Casino de Gouden Driehoek">
+  <component name="RunManager" selected="Python.main">
     <configuration name="Horlings - Week 1 - Casino de Gouden Driehoek (2)" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="PythonProject1" />
       <option name="ENV_FILES" value="" />
@@ -176,7 +171,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="Horlings - Week 1 - Casino de Gouden Driehoek" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+    <configuration name="main" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
       <module name="PythonProject1" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -230,6 +225,7 @@
     </configuration>
     <list>
       <item itemvalue="Python.Horlings - Week 1 - Casino de Gouden Driehoek" />
+      <item itemvalue="Python.main" />
       <item itemvalue="Python.roulette" />
       <item itemvalue="Python.Horlings - Week 1 - Casino de Gouden Driehoek (2)" />
     </list>
@@ -260,7 +256,8 @@
       <workItem from="1794933707481" duration="5370000" />
       <workItem from="1795182192974" duration="12658000" />
       <workItem from="1795891312966" duration="1441000" />
-      <workItem from="1795892777228" duration="2126000" />
+      <workItem from="1795892777228" duration="5079000" />
+      <workItem from="1795898127926" duration="461000" />
     </task>
     <task id="LOCAL-00001" summary="Initiele Commit">
       <option name="closed" value="true" />
@@ -334,7 +331,15 @@
       <option name="project" value="LOCAL" />
       <updated>1795894970338</updated>
     </task>
-    <option name="localTasksCounter" value="10" />
+    <task id="LOCAL-00010" summary="Toevoeging van roulette.py inclusief spelregels">
+      <option name="closed" value="true" />
+      <created>1795895167918</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1795895167918</updated>
+    </task>
+    <option name="localTasksCounter" value="11" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -345,7 +350,19 @@
       <map>
         <entry key="MAIN">
           <value>
-            <State />
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="origin/main" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
           </value>
         </entry>
       </map>
@@ -368,5 +385,6 @@
     <SUITE FILE_PATH="coverage/Horlings___Week_1___Casino_de_Gouden_Driehoek_py$Horlings___Week_1___Casino_de_Gouden_Driehoek__2_.coverage" NAME="Horlings - Week 1 - Casino de Gouden Driehoek (2) Coverage Results" MODIFIED="1795186639187" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/main_py$Horlings___Week_1___Casino_de_Gouden_Driehoek.coverage" NAME="Horlings - Week 1 - Casino de Gouden Driehoek Coverage Results" MODIFIED="1795894514748" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/Horlings___Week_1___Casino_de_Gouden_Driehoek_py$roulette.coverage" NAME="roulette Coverage Results" MODIFIED="1795892334709" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/main_py$main.coverage" NAME="main Coverage Results" MODIFIED="1795898322254" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>
